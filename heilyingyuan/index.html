@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑驴影院电视剧免费观看_高清剧集在线追剧_免费电视剧资源平台</title>
+<meta name="description" content="黑驴影院提供电视剧免费观看服务，海量高清剧集在线追剧，涵盖国产剧、美剧、韩剧、悬疑剧等热门资源，免注册即点即看，更新及时流畅稳定。">
+<meta name="keywords" content="黑驴影院,电视剧免费观看,高清剧集在线追剧,免费电视剧资源">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2b7a9e;
+  --accent:#f0a63a;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ink:#1c2632;
+  --muted:#5c6b7a;
+  --line:#dde5ec;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,38,50,.08);
+  --shadow-hover:0 14px 36px rgba(31,78,121,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;color:var(--brand);letter-spacing:.5px}
+.logo .dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.95rem;box-shadow:var(--shadow)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.5rem .78rem;border-radius:9px;font-size:.94rem;color:var(--muted);
+  transition:.25s;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:#e9f1f8;color:var(--brand);outline:none}
+.nav a.active{color:var(--brand);background:#e3eef7;font-weight:700}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(115deg,#122e47 0%,#1f4e79 48%,#2b7a9e 100%);
+  padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(240,166,58,.28),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.2vw,2.7rem);line-height:1.35;font-weight:850;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{margin-top:1.1rem;font-size:1.02rem;color:#d6e6f2;max-width:36rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;
+  padding:.75rem 1.4rem;border-radius:11px;font-size:.96rem;font-weight:650;
+  transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#25200f}
+.btn-primary:hover{background:#ffb84f;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.38)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent);font-weight:800}
+.hero-stats div span{font-size:.83rem;color:#bcd3e4}
+.hero-media{position:relative}
+.hero-media img{border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.35);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;color:var(--brand);
+  padding:.65rem 1rem;border-radius:12px;font-size:.85rem;font-weight:700;
+  box-shadow:var(--shadow-hover);
+}
+
+/* Section base */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);font-weight:820;line-height:1.4}
+.section-head p{color:var(--muted);margin-top:.7rem;font-size:.97rem}
+h3{font-size:1.08rem;font-weight:750}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.45rem 1rem;border-radius:99px;font-size:.88rem;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:650}
+.search-box{position:relative;margin-left:auto}
+.search-box input{
+  padding:.55rem 1rem .55rem 2.2rem;border-radius:99px;border:1px solid var(--line);
+  font-size:.9rem;font-family:inherit;width:230px;background:#fff;color:var(--ink);transition:.25s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(43,122,158,.15)}
+.search-box::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.1rem}
+.no-result{padding:2rem;text-align:center;color:var(--muted);display:none;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* Card grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:.3s;border:1px solid #eef3f8;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card-cover{position:relative;overflow:hidden}
+.card-cover img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-cover img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,78,121,.88);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:6px;font-weight:600;letter-spacing:.5px;
+}
+.tag.hot{background:rgba(224,122,39,.92)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body p{font-size:.89rem;color:var(--muted)}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#8896a4;margin-top:auto;padding-top:.5rem;border-top:1px dashed #eef2f6}
+.card-actions{display:flex;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;
+  font-size:.8rem;padding:.3rem .6rem;color:var(--muted);transition:.22s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeee9;border-color:#f0a08a;color:#c9502f;font-weight:650}
+.icon-btn.saved{background:#eef6e9;border-color:#9ecb84;color:#3f7a2c;font-weight:650}
+
+/* About / features */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid #eef3f8;
+  box-shadow:var(--shadow);transition:.28s;
+}
+.feature:hover{transform:translateY(-4px);border-color:#cfe1ee}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:#e6f0f8;color:var(--brand);font-size:1.3rem;margin-bottom:.8rem;font-weight:800;
+}
+.feature h3{margin-bottom:.45rem}
+.feature p{font-size:.88rem;color:var(--muted)}
+
+/* Article list */
+.article-band{background:#fff;border-radius:16px;padding:2rem;box-shadow:var(--shadow);border:1px solid #eef3f8}
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem 2rem}
+.article-item{padding-bottom:1rem;border-bottom:1px solid #f0f4f8}
+.article-item:last-child{border-bottom:0}
+.article-item h3 a{transition:.2s;color:var(--ink)}
+.article-item h3 a:hover{color:var(--brand-2)}
+.article-item p{font-size:.87rem;color:var(--muted);margin-top:.35rem}
+.article-item .meta{font-size:.78rem;color:#98a5b2;margin-top:.45rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid #eaf0f6;border-radius:12px;margin-bottom:.8rem;overflow:hidden;box-shadow:0 3px 12px rgba(28,38,50,.04)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:650;font-family:inherit;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq-q:hover{background:#f6fafd;color:var(--brand)}
+.faq-q .arrow{transition:.3s;color:var(--brand-2);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;font-size:.9rem;color:var(--muted);padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.2rem 1.1rem}
+
+/* Comment */
+.comment-box{background:#fff;border-radius:16px;padding:1.8rem;border:1px solid #eef3f8;box-shadow:var(--shadow)}
+.comment-box textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:.85rem 1rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;color:var(--ink);transition:.2s;
+}
+.comment-box textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(43,122,158,.13)}
+.comment-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;gap:1rem;flex-wrap:wrap}
+.comment-list{margin-top:1.6rem;display:flex;flex-direction:column;gap:1rem}
+.comment{background:#f8fbfd;border-radius:11px;padding:.9rem 1.1rem;border:1px solid #eef4f9}
+.comment .who{display:flex;justify-content:space-between;font-size:.82rem;color:#8896a4;margin-bottom:.3rem}
+.comment .who b{color:var(--brand);font-size:.88rem}
+.comment p{font-size:.9rem;color:#3d4a58}
+
+/* Footer */
+.site-footer{background:#132a3d;color:#b9cddc;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;font-weight:700}
+.site-footer p,.site-footer li{font-size:.86rem;line-height:2;color:#9db4c6}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid #22415a;margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;font-size:.8rem;color:#7f97aa;flex-wrap:wrap;gap:.6rem}
+
+/* Toast & Top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#1c2632;color:#fff;padding:.7rem 1.4rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.32s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:var(--shadow-hover);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .article-list{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 1rem 1rem;
+    display:none;box-shadow:0 12px 24px rgba(28,38,50,.1);gap:.2rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem}
+  .hero{padding:3rem 0 2.6rem}
+  .grid-3{grid-template-columns:1fr}
+  .grid-2{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.4rem}
+  section{padding:2.6rem 0}
+  .article-band{padding:1.4rem}
+  .comment-box{padding:1.3rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="黑驴影院首页">
+      <span class="dot">影</span>黑驴影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#hot" class="active">热播剧集</a>
+      <a href="#features">平台特色</a>
+      <a href="#news">影视资讯</a>
+      <a href="#guide">观看指南</a>
+      <a href="#comments">观众点评</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">黑驴影院电视剧免费观看，<em>高清剧集在线追剧</em>一站直达</h1>
+        <p class="lead">在快节奏的生活里，追剧是最轻松的放松方式。黑驴影院聚合国产剧、美剧、韩剧、悬疑剧与年代剧等热门剧集资源，打开页面即可在线观看，高清画质、播放流畅、免注册即点即看，让每一段空闲时间都有好剧相伴。</p>
+        <div class="hero-actions">
+          <a href="#hot" class="btn btn-primary">立即观看热播剧</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本站 →</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8600+</strong><span>收录剧集</span></div>
+          <div><strong>28万</strong><span>日活跃观众</span></div>
+          <div><strong>4.8</strong><span>观众综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="黑驴影院首页电视剧免费观看高清剧集推荐界面" loading="eager" width="900" height="675">
+        <div class="hero-badge">今日更新 146 集 · 在线可看</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hot -->
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Hot Series</span>
+        <h2 id="hotTitle">黑驴影院热播剧集推荐</h2>
+        <p>按类型与热度筛选，快速找到想看的电视剧。所有剧集均支持免费观看，点击卡片上的收藏与点赞可以记录你的追剧偏好。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="国产剧" type="button">国产剧</button>
+        <button class="chip" data-filter="悬疑剧" type="button">悬疑剧</button>
+        <button class="chip" data-filter="韩剧" type="button">韩剧</button>
+        <button class="chip" data-filter="美剧" type="button">美剧</button>
+        <div class="search-box">
+          <input type="search" id="seriesSearch" placeholder="搜索剧名或类型…" aria-label="搜索剧集">
+        </div>
+      </div>
+
+      <div class="grid-3" id="seriesGrid">
+        <article class="card" data-cat="国产剧">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70" alt="国产都市情感剧在线观看海报" loading="lazy" width="800" height="500">
+            <span class="tag hot">热播榜首</span>
+          </div>
+          <div class="card-body">
+            <h3>长风入海</h3>
+            <p>都市职场群像剧，讲述三位年轻人在航运业中共同成长的故事。节奏紧凑，人物弧光完整，适合喜欢现实题材的观众。</p>
+            <div class="card-meta">
+              <span>国产剧 · 42集</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button">♡ 点赞 <span>1286</span></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑剧">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=70" alt="悬疑推理剧免费观看剧照" loading="lazy" width="800" height="500">
+            <span class="tag">高分悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雾中间隔</h3>
+            <p>一桩旧案牵出十五年前的谜团，刑警与法医双线推进。剧本反转自然，美术与配乐质感出色，是近期口碑优异的悬疑剧集。</p>
+            <div class="card-meta">
+              <span>悬疑剧 · 24集</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button">♡ 点赞 <span>942</span></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="韩剧">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=800&q=70" alt="韩剧浪漫爱情剧在线追剧画面" loading="lazy" width="800" height="500">
+            <span class="tag hot">口碑新番</span>
+          </div>
+          <div class="card-body">
+            <h3>春夜来信</h3>
+            <p>以小镇邮局为线索的治愈系爱情故事，风格清新恬淡。台词细腻，画面如旅行明信片，适合夜晚安静观看。</p>
+            <div class="card-meta">
+              <span>韩剧 · 16集</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button">♡ 点赞 <span>1583</span></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="美剧">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="美剧科幻题材电视剧免费观看场景" loading="lazy" width="800" height="500">
+            <span class="tag">科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>轨道尽头</h3>
+            <p>近未来背景的太空站题材剧，探讨资源与信任议题。世界观设定详尽，群像塑造扎实，适合喜欢硬科幻的观众。</p>
+            <div class="card-meta">
+              <span>美剧 · 10集</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button">♡ 点赞 <span>671</span></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="国产剧">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=800&q=70" alt="国产年代剧在线观看高清剧照" loading="lazy" width="800" height="500">
+            <span class="tag">年度佳作</span>
+          </div>
+          <div class="card-body">
+            <h3>旧巷灯火</h3>
+            <p>以老城区改造为背景的年代群像剧，讲述几户人家的几十年变迁。生活质感真实，演员表演自然，值得细细品味。</p>
+            <div class="card-meta">
+              <span>国产剧 · 38集</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button">♡ 点赞 <span>1120</span></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑剧">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="悬疑剧黑驴影院电视剧免费观看推荐" loading="lazy" width="800" height="500">
+            <span class="tag">烧脑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七封回信</h3>
+            <p>一封迟到多年的信件重启调查，叙事在时间线之间穿梭。细节埋线密集，二刷常能发现新的线索，适合推理爱好者。</p>
+            <div class="card-meta">
+              <span>悬疑剧 · 20集</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button">♡ 点赞 <span>803</span></button>
+                <button class="icon-btn save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的剧集，换个关键词试试，或点击“全部”查看完整片单。</p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Why Us</span>
+        <h2 id="featTitle">为什么选择黑驴影院在线追剧</h2>
+        <p>我们关注观看体验的每一个细节：加载速度、画质清晰度、剧集更新节奏与页面操作的顺手程度，让电视剧免费观看这件事更简单。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">⚡</div>
+          <h3>加载快速</h3>
+          <p>采用轻量化页面结构与图片懒加载，打开即播，减少等待，弱网环境也能顺畅浏览剧集列表。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">HD</div>
+          <h3>高清画质</h3>
+          <p>主推剧集提供高清片源，画面细节与色彩表现更完整，大屏与小屏都能获得清晰观感。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">↻</div>
+          <h3>更新及时</h3>
+          <p>热播剧集按播出节奏持续更新，无需反复搜索，收藏后在片单中即可快速找到最新进度。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">◎</div>
+          <h3>免注册观看</h3>
+          <p>不强制注册即可浏览与观看，减少登录步骤，把时间留给剧情本身，追剧更省心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Insight</span>
+        <h2 id="newsTitle">影视资讯与剧集解析</h2>
+        <p>从题材趋势到单剧细节，这里整理了与电视剧观看相关的观察与解读，帮助你在选择剧集时更有方向。</p>
+      </div>
+      <div class="article-band">
+        <div class="article-list">
+          <article class="article-item">
+            <h3><a href="#news">现实题材剧为何持续走热</a></h3>
+            <p>近两年都市与职场题材在观众中反响稳定，原因在于人物困境更贴近日常。剧集把叙事重心放在选择与成长上，观众容易产生代入感，讨论度自然更高。</p>
+            <div class="meta">2026-11-28 · 剧集观察</div>
+          </article>
+          <article class="article-item">
+            <h3><a href="#news">悬疑剧的节奏把控之道</a></h3>
+            <p>悬疑剧的吸引力不只在反转，更在于信息释放的节奏。优秀的作品会在每集结尾留下恰到好处的钩子，让追剧变成一种期待，而不是疲劳。</p>
+            <div class="meta">2026-11-21 · 题材解析</div>
+          </article>
+          <article class="article-item">
+            <h3><a href="#news">短剧集成为通勤时间新选择</a></h3>
+            <p>二十分钟左右的单集体量更适配碎片时间，观看门槛低、完播率高。对于上班族来说，用一集剧缓冲一天的情绪，是低成本的放松方式。</p>
+            <div class="meta">2026-11-15 · 观看习惯</div>
+          </article>
+          <article class="article-item">
+            <h3><a href="#news">海外剧集的本地化观看体验</a></h3>
+            <p>字幕质量直接影响观感。清晰的时间轴、准确的口语化翻译与合理的断句，能让非母语剧集的情绪表达更完整，观看过程也更沉浸。</p>
+            <div class="meta">2026-11-06 · 观看体验</div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guideTitle">黑驴影院电视剧免费观看指南</h2>
+        <p>初次访问的观众可以按以下步骤快速上手，从选剧到收藏，全流程无需复杂设置。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-body">
+            <h3>第一步：按类型锁定片单</h3>
+            <p>在热播剧集区使用类型筛选按钮，选择国产剧、悬疑剧、韩剧或美剧，页面会即时过滤出对应剧集。也可以直接在搜索框输入剧名关键词，快速定位目标。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>第二步：用收藏管理追剧进度</h3>
+            <p>点击卡片上的收藏按钮即可切换状态，已收藏的剧集按钮会高亮显示。点赞按钮会实时更新数字，方便你标记喜欢的作品，形成个人化的追剧清单。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>第三步：关注更新与资讯</h3>
+            <p>影视资讯区会持续更新题材解析与观看建议，帮助判断一部剧是否符合口味。定期回访页面，可第一时间了解热播剧集的更新动态。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>第四步：参与点评与讨论</h3>
+            <p>在观众点评区留下你的观后感，或浏览其他观众的短评。理性讨论剧情与人物，能让追剧体验更有参与感，也可能发现被忽略的细节。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comments -->
+  <section id="comments" aria-labelledby="cmtTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Reviews</span>
+        <h2 id="cmtTitle">观众点评：他们这样评价追剧体验</h2>
+        <p>以下是观众在黑驴影院观看电视剧后留下的短评，内容围绕剧集本身与观看感受。</p>
+      </div>
+      <div class="comment-box">
+        <label for="cmtInput" style="font-weight:700;font-size:.95rem">写下你的观后感</label>
+        <textarea id="cmtInput" placeholder="聊聊你最近在追的剧，或对某部剧集的看法…" style="margin-top:.6rem"></textarea>
+        <div class="comment-foot">
+          <span style="font-size:.82rem;color:#8896a4">评论仅保存在本页面，刷新后清空。</span>
+          <button class="btn btn-primary" id="cmtSubmit" type="button" style="padding:.55rem 1.3rem">发布点评</button>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <div class="who"><b>林间漫步</b><span>2026-11-30</span></div>
+            <p>《雾中间隔》的节奏确实稳，前几集铺垫得耐心，后面收线很干净，属于越看越入戏的类型。</p>
+          </div>
+          <div class="comment">
+            <div class="who"><b>晚安频段</b><span>2026-11-27</span></div>
+            <p>春夜来信的画面太舒服了，下班后看一集刚好放空。黑驴影院的片单分类做得挺清楚，找剧不费劲。</p>
+          </div>
+          <div class="comment">
+            <div class="who"><b>南山客</b><span>2026-11-23</span></div>
+            <p>旧巷灯火的生活细节很扎实，邻里之间的对话写得真实。适合慢慢看，不适合倍速。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于电视剧免费观看的常见问题</h2>
+        <p>整理观众最常提问的几个问题，帮助你更顺畅地使用本站。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">黑驴影院的电视剧都支持免费观看吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>页面所列热播剧集均提供免费观看入口，无需付费订阅即可浏览与播放。部分剧集可能根据版权情况调整片源，具体以页面展示为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">观看电视剧需要注册账号吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>不需要强制注册。你可以直接浏览片单、筛选剧集并在线观看。收藏与点赞为页面内的轻量交互，用于标记偏好，不涉及个人账号体系。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">剧集通常会多久更新一次？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>热播剧集通常跟随播出节奏更新，连载剧按集推进。页面会持续维护片单，建议将常看的剧集收藏，方便下次快速回到对应条目。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">手机上观看画面会不清晰吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>页面采用响应式布局与弹性图片，手机端会根据屏幕宽度自动调整排版，画面质量取决于片源本身。建议在稳定网络环境下观看，以获得更连贯的体验。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">找不到想看的剧怎么办？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>可以先尝试在搜索框输入剧名关键词或类型名称。若仍未找到，说明该剧暂未收录，可关注影视资讯区了解后续片单动态。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>黑驴影院</h4>
+        <p>专注电视剧免费观看与高清剧集在线追剧体验，覆盖国产剧、悬疑剧、韩剧与美剧等多元类型，让找剧、追剧更简单。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">热播剧集</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>剧集类型</h4>
+        <ul>
+          <li><a href="#hot">国产剧在线观看</a></li>
+          <li><a href="#hot">悬疑剧免费观看</a></li>
+          <li><a href="#hot">韩剧高清追剧</a></li>
+          <li><a href="#hot">美剧在线播放</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <p>内容反馈：feedback@heilu-cinema.example</p>
+        <p>合作咨询：partner@heilu-cinema.example</p>
+        <p>每日 9:00 - 22:00 在线响应</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑驴影院 · 电视剧免费观看与高清剧集在线追剧平台</span>
+      <span>页面内容仅供演示与观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑驴影院",
+  "url": "https://example.com/",
+  "description": "黑驴影院提供电视剧免费观看服务，海量高清剧集在线追剧，涵盖国产剧、美剧、韩剧、悬疑剧等热门资源。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黑驴影院"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = nav.querySelectorAll('a');
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  /* 类型筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#seriesGrid .card');
+  var searchInput = document.getElementById('seriesSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = kw === '' || text.indexOf(kw) > -1;
+      if(matchCat && matchKw){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var num = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = num - 1;
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = num + 1;
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+        showToast('点赞成功，感谢支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '已收藏';
+        showToast('已加入追剧清单');
+      }
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('播放页链接已复制，可分享给好友');
+      }).catch(function(){
+        showToast('可复制浏览器地址栏链接进行分享');
+      });
+    } else {
+      showToast('可复制浏览器地址栏链接进行分享');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen){ item.classList.add('open'); }
+    });
+  });
+
+  /* 评论 */
+  var cmtInput = document.getElementById('cmtInput');
+  var cmtList = document.getElementById('commentList');
+  document.getElementById('cmtSubmit').addEventListener('click', function(){
+    var val = cmtInput.value.trim();
+    if(val.length < 3){
+      showToast('点评内容太短，至少写 3 个字');
+      return;
+    }
+    var div = document.createElement('div');
+    div.className = 'comment';
+    var now = new Date();
+    var dateStr = now.getFullYear() + '-' + String(now.getMonth()+1).padStart(2,'0') + '-' + String(now.getDate()).padStart(2,'0');
+    var who = document.createElement('div');
+    who.className = 'who';
+    var b = document.createElement('b');
+    b.textContent = '本页访客';
+    var span = document.createElement('span');
+    span.textContent = dateStr;
+    who.appendChild(b);
+    who.appendChild(span);
+    var p = document.createElement('p');
+    p.textContent = val;
+    div.appendChild(who);
+    div.appendChild(p);
+    cmtList.insertBefore(div, cmtList.firstChild);
+    cmtInput.value = '';
+    showToast('点评已发布');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
